@@ -63,7 +63,6 @@ python3 eval.py             # held-out evaluation -> dataset/eval.csv
 - Member 2: [name, roll]
 - Member 3: [name, roll]
 - Member 4: [name, roll]
-- Member 5: [name, roll]
 
 ## Report and presentation
 - Final report: OptiPass_Final_Report.docx
