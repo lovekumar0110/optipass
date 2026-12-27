@@ -57,3 +57,17 @@ python3 eval.py             # held-out evaluation -> dataset/eval.csv
 - No trained model yet; `predict()` returns -Oz.
 - Semantic errors have no line numbers.
 - `&&` and `||` are not short-circuit.
+
+## Team
+- Love Kumar (Leader, roll 72294)
+- Member 2: [name, roll]
+- Member 3: [name, roll]
+- Member 4: [name, roll]
+- Member 5: [name, roll]
+
+## Report and presentation
+- Final report: OptiPass_Final_Report.docx
+- Pitch deck: OptiPass_Pitch.pptx
+
+## License
+MIT. LLVM (Apache 2.0 with LLVM exception), CompilerGym (MIT) and scikit-learn (BSD) are used under their licences.
