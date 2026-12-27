@@ -60,9 +60,9 @@ python3 eval.py             # held-out evaluation -> dataset/eval.csv
 
 ## Team
 - Love Kumar (Leader, roll 72294)
-- Member 2: [name, roll]
-- Member 3: [name, roll]
-- Member 4: [name, roll]
+- M Noman (70278)
+- Soojal Raja (70237)
+- Syed Sufyan Ali Shah (72412)
 
 ## Report and presentation
 - Final report: OptiPass_Final_Report.docx
